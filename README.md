@@ -1,5 +1,9 @@
 # Tacitum Adverse Media Screen
 
+[![tests](https://github.com/tomcode1000/tacitum-adverse-media/actions/workflows/test.yml/badge.svg)](https://github.com/tomcode1000/tacitum-adverse-media/actions/workflows/test.yml) [![demo video](https://img.shields.io/badge/demo%20video-4%20min-red?logo=youtube)](https://youtu.be/pbUE7bz3jtc)
+
+Standalone repo: https://github.com/tomcode1000/tacitum-adverse-media (history copied from [tacitum/miner](https://github.com/tomcode1000/tacitum-adverse-media), original dates kept). Check it with no keys or network: `git clone https://github.com/tomcode1000/tacitum-adverse-media && cd tacitum-adverse-media && npm test` (14 tests, Node 20+).
+
 **A Telegraph provider that returns twelve months of adverse news on any company or person, with sources, for $0.01.**
 
 Telegraph Hackathon Season II, **Track 02 (Miners / Providers)**. Built alongside [Tacitum](https://github.com/tomcode1000/tacitum/blob/main/README.md) (Track 01), which is its first paying user, but a separate service with its own registration, endpoint and tests.
