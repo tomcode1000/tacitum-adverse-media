@@ -2,7 +2,7 @@
 
 **A Telegraph provider that returns twelve months of adverse news on any company or person, with sources, for $0.01.**
 
-Telegraph Hackathon Season II, **Track 02 (Miners / Providers)**. Built alongside [Tacitum](../README.md) (Track 01), which is its first paying user, but a separate service with its own registration, endpoint and tests.
+Telegraph Hackathon Season II, **Track 02 (Miners / Providers)**. Built alongside [Tacitum](https://github.com/tomcode1000/tacitum/blob/main/README.md) (Track 01), which is its first paying user, but a separate service with its own registration, endpoint and tests.
 
 | | |
 |---|---|
@@ -66,7 +66,7 @@ Only the test row is a fair estimate. Before the last round of rules, the holdou
 curl "https://adverse.54-255-109-186.sslip.io/api/adverse?query=Barclays%20PLC"
 ```
 
-**Through Telegraph** (paid, receipted; needs a Sepolia wallet with test USDC in its Telegraph escrow, see the main [docs](../web/docs.html#funds)):
+**Through Telegraph** (paid, receipted; needs a Sepolia wallet with test USDC in its Telegraph escrow, see the main [docs](https://github.com/tomcode1000/tacitum/blob/main/web/docs.html#funds)):
 
 ```js
 import { createClient } from "tacitum";               // or any x402 client
